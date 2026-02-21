@@ -1,0 +1,8 @@
+# ignore all ipynb
+*.ipynb
+
+# ignore cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
